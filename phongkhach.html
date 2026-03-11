@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <title>Phòng Khách</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/round-slider@1.6.1/dist/roundslider.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/round-slider@1.6.1/dist/roundslider.min.js"></script>
+</head>
+
+<body>
+
+  <div class="main-wrapper">
+    
+    <div class="sidebar">
+      <h3><i class="fas fa-home"></i> Smart Home</h3>
+      <a href="phongkhach.html" class="menu-item active"><i class="fas fa-couch"></i> Phòng Khách</a>
+      <a href="phongngu.html" class="menu-item"><i class="fas fa-bed"></i> Phòng Ngủ</a>
+      <a href="phongbep.html" class="menu-item"><i class="fas fa-utensils"></i> Phòng Bếp</a>
+      
+      <hr style="border-color: #444; margin: 20px 0;">
+      
+      <div style="text-align: center;">
+         <button id="set-light" style="padding: 5px 10px; cursor: pointer;">Sáng</button>
+         <button id="set-dark" style="padding: 5px 10px; cursor: pointer;">Tối</button>
+      </div>
+    </div>
+
+    <div class="content-area">
+      <h2 class="page-title">Phòng Khách</h2>
+
+      <div class="devices-container">
+        
+        <div class="card-device">
+          <img id="denId_01" class="bulb-img" src="https://www.w3schools.com/js/pic_bulboff.gif">
+          <div class="btn-group-custom">
+            <button class="btn-custom btn-on" id="btnOnId_01">ON</button>
+            <button class="btn-custom btn-off" id="btnOffId_01">OFF</button>
+          </div>
+        </div>
+
+        <div class="card-device">
+          <img id="denId_02" class="bulb-img" src="https://www.w3schools.com/js/pic_bulboff.gif">
+          <div class="btn-group-custom">
+            <button class="btn-custom btn-on" id="btnOnId_02">ON</button>
+            <button class="btn-custom btn-off" id="btnOffId_02">OFF</button>
+          </div>
+        </div>
+
+        <div class="card-device">
+          <img id="denId_03" class="bulb-img" src="https://www.w3schools.com/js/pic_bulboff.gif">
+          <div class="btn-group-custom">
+            <button class="btn-custom btn-on" id="btnOnId_03">ON</button>
+            <button class="btn-custom btn-off" id="btnOffId_03">OFF</button>
+          </div>
+        </div>
+
+        <div class="card-device">
+          <img id="bulb01" class="bulb-img" src="https://www.w3schools.com/js/pic_bulbon.gif" style="opacity:0.5;">
+          <div style="width: 100%; display: flex; align-items: center; justify-content: center; gap: 10px;">
+            <span id="sliderNgangValue" style="font-weight: bold; font-size: 1.2rem;">5</span>
+            <input type="range" min="0" max="10" value="5" id="sliderNgangId" style="width: 80%; cursor: pointer;">
+          </div>
+          <div class="slider-label">Độ sáng</div>
+        </div>
+
+        <div class="card-device">
+          <div id="sliderTronId_01"></div>
+          <div class="slider-label">NHIỆT ĐỘ</div>
+        </div>
+
+        <div class="card-device">
+          <div id="sliderTronId_02"></div>
+          <div class="slider-label">ĐỘ ẨM</div>
+        </div>
+
+      </div> </div> </div> <script src="app.js"></script>
+</body>
+</html>
